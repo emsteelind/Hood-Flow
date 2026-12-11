@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">HoodFlow</string>
+    <string name="app_subtitle">Kitchen Hood Extraction Calculator</string>
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_standards">Standards</string>
+    <string name="tab_report">Report &amp; PDF</string>
+    <string name="export_pdf">Export PDF</string>
+    <string name="share_report">Share Report</string>
+    <string name="cd_hood_diagram">Interactive commercial kitchen exhaust hood airflow diagram</string>
+    <string name="cd_standard_info">Standard engineering methodology details</string>
+    <string name="cd_reset_defaults">Reset inputs to default engineering values</string>
+    <string name="cd_toggle_units">Toggle metric and imperial input units</string>
+    <string name="cd_add_appliance">Add cooking appliance</string>
+    <string name="cd_remove_appliance">Remove cooking appliance</string>
+</resources>

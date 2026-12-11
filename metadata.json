@@ -1,0 +1,8 @@
+{
+  "name": "Remix HoodFlow",
+  "description": "Commercial kitchen hood extraction flow rate calculator supporting DW172, ASTM, VDI 2052, SS 53, and NFPA 96 with PDF report export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
